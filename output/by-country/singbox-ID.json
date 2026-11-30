@@ -5,20 +5,20 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "172.66.47.45",
+      "tag": "🇮🇩 印尼 (Indonesia) 01 - xiaohe",
+      "server": "110.232.84.214",
       "server_port": 443,
-      "uuid": "92bc7ca2-cc42-4894-aea9-a0c3907b2dd6",
+      "uuid": "c3d91e48-6d7c-406d-aea3-b99c575dcd80",
       "tls": {
         "enabled": true,
-        "server_name": "audit-opt-roommate-trademarks.trycloudflare.com",
-        "insecure": true
+        "server_name": "id1vpn.jagoanip.my.id",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/vl-92bc7ca2",
+        "path": "/vless",
         "headers": {
-          "Host": "audit-opt-roommate-trademarks.trycloudflare.com"
+          "Host": "id1vpn.jagoanip.my.id"
         }
       }
     },
@@ -27,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇮🇩 印尼 (Indonesia) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇮🇩 印尼 (Indonesia) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
