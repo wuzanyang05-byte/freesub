@@ -8,23 +8,23 @@
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
       "server": "203.198.86.142",
       "server_port": 443,
-      "password": "b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9",
+      "password": "bdf3e15e-c64c-11ea-82ef-f23c9164ca5d",
       "tls": {
         "enabled": true,
-        "server_name": "7fdd21d0-tpneo0-tpsg94-1jbj0.nw4.hyhuawei.com",
+        "server_name": "72755f9b-tpneo0-tsdg75-tlhh.nw4.hyhuawei.com",
         "insecure": false
       }
     },
     {
-      "type": "anytls",
+      "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
-      "server": "5641sdds.df6h451rh.xin",
+      "server": "119.236.249.180",
       "server_port": 443,
-      "password": "0324fbc29561",
+      "password": "ae5338ae-9a70-58c9-3d47-7d54a5675715",
       "tls": {
         "enabled": true,
-        "server_name": "images.ctfassets.net",
-        "insecure": true
+        "server_name": "54045aec-tpneo0-tv7dx2-py5w.hk3.hyhuawei.com",
+        "insecure": false
       }
     },
     {
