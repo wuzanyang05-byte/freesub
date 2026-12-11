@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  server: 222.167.237.236
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
+  tls: true
+  servername: tansy-crest.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3fa1cdac1830d911
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   server: 103.88.243.142
   port: 11592
   udp: true
@@ -12,17 +25,34 @@ proxies:
   password: 41edb44c8e
   sni: 103.88.243.142
   skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: 217.198.13.11
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6dc6df7c-6c06-43df-aa11-ec3e9750ac8b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: _qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM
+    short-id: 3f8f63d4b2a5226f
+  servername: edge.copperkiln.top
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 rules:
 - MATCH,PROXIES
